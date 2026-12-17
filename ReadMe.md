@@ -111,6 +111,7 @@ Please enrolled in the following courses to strengthen knowledge and practical s
 - **[Machine Learning Crash Course by Miscrofot](**https://github.com/microsoft/ML-For-Beginners**)** - FREE
 #### Blog Webite 
 - **[MLAcademy](https://www.learnmlacademy.com)** - FREE
+- **[Linear Algebra for AI and ML](https://aicoursepress.com/courses/linear-algebra-for-ai-and-ml/chapters/vectors.html)** - FREE
 ## 📚Chapter: 1  - **Introduction to Linear Algebra and to Mathematics for Machine Learning**
  
 | Topic Name/Tutorial  | Video | Code |Extra Resources|
